@@ -5,6 +5,16 @@ SELECT (
             salary,
             DENSE_RANK() OVER (ORDER BY salary DESC) as rnk
         FROM Employee
-    ) as RankedSalaries
+    ) AS RankedSalaries
     WHERE rnk = 2
-) as SecondHighestSalary;
+
+) AS SecondHighestSalary
+
+
+
+
+-- # Write your MySQL query statement below
+-- SELECT MAX(salary) as SecondHighestSalary
+-- FROM Employee
+-- WHERE salary < (SELECT MAX(salary) 
+--     FROM Employee);
