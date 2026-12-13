@@ -2,7 +2,8 @@ class Solution {
 public:
     char shift(char c, char d){
         int digit = int(d - '0');
-        return char(c + digit);
+        int dd = int (c - 'a');
+        return char((digit + dd) + 'a');
     }
 
     string replaceDigits(string s) {
