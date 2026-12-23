@@ -9,8 +9,8 @@ class Solution(object):
     def minCost(self, nums, cost):
         l = min(nums)
         r = max(nums)
-        ans = float('inf')
-        
+        ans = 1e18
+
         while l <= r:
             mid1 = l + (r - l) // 3
             mid2 = r - (r - l) // 3
