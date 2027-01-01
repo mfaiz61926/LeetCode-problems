@@ -343,6 +343,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/mfaiz61926/LeetCode-problems/tree/master/0069-sqrtx) |
+| [0278-first-bad-version](https://github.com/mfaiz61926/LeetCode-problems/tree/master/0278-first-bad-version) |
 | [0410-split-array-largest-sum](https://github.com/mfaiz61926/LeetCode-problems/tree/master/0410-split-array-largest-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/mfaiz61926/LeetCode-problems/tree/master/0540-single-element-in-a-sorted-array) |
 | [0875-koko-eating-bananas](https://github.com/mfaiz61926/LeetCode-problems/tree/master/0875-koko-eating-bananas) |
@@ -725,4 +726,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/mfaiz61926/LeetCode-problems/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/mfaiz61926/LeetCode-problems/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
